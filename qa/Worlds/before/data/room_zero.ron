@@ -1,0 +1,18 @@
+(
+    version: 1,
+    half_width: 2.25,
+    half_depth: 2.52,
+    ceiling: 2.87,
+    wardrobe: (0.0, 0.0, -1.74),
+    desk: (-1.84, 0.0, -0.24),
+    bed: (1.58, 0.0, 0.40),
+    chair: (-1.11, 0.0, -0.11),
+    shelf: (1.52, 0.0, -2.24),
+    wall: 0x50757b,
+    panel: 0x244652,
+    trim: 0xd4bb90,
+    wood: 0x8c4d31,
+    brass: 0xe9b56a,
+    quilt: 0x355e78,
+    rug: 0x973e2b,
+)

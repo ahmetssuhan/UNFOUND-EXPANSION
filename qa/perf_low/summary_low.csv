@@ -1,0 +1,4 @@
+scene,family,seed,tier,frames,res_w,res_h,mean_cpu_ms,mean_ms,p50_ms,p95_ms,p99_ms,max_ms,mean_fps,mean_tris,mean_draws,mean_instances,peak_pool_mb
+city,3,161644,low,900,1440,810,4.381,6.934,6.810,8.472,10.096,25.542,144.22,224050,72,73,32
+forest,2,262644,low,900,1440,810,1.134,3.674,3.514,4.551,5.073,6.592,272.15,644005,46,47,64
+flat2d,9,363644,low,900,1440,810,0.893,3.321,3.185,4.163,4.728,5.226,301.09,7275,1,2,32

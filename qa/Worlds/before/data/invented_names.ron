@@ -1,0 +1,25 @@
+(
+    version: 1,
+    shop_names: [
+        "Veyra's Crust & Crumb", "Solenne Pastries", "The Kettle & Cup", "Oakhaven Tea House",
+        "Coriander & Clove", "Linden Market Deli", "Orchard Row Greens", "Tideglass Tanks",
+        "Briarwood Florist", "Mossgate Nursery", "Halcyon Folio", "The Narrow Spine",
+        "Quill & Vellum", "Ochre Palette", "Gilt & Mitre", "The Borrowed Room",
+        "Tick & Pendulum", "Vesper Jewels", "Clearwater Optics", "Shutter & Grain",
+        "Spool & Wax", "Reed & Fretwork", "Hammersmith Pianos", "Wooden Whistle Toys",
+        "Trestle & Track", "Coin & Cathode", "Margin & Zine", "Mask & Velvet",
+        "Crown & Felt", "Thimble & Seam", "Loom & Selvedge", "Last & Cobble",
+        "Brolly & Canopy", "Brass Filament", "Satin & Mortise", "Kestrel Weaves",
+        "Kiln & Glaze", "Amber Blowpipe", "Tallow & Wick", "Sandalwood & Rain",
+        "Lye & Cedar", "Porcelain & Comb", "Spin & Steam", "Herb & Alembic",
+        "Rivet & Plane", "Volt & Coil", "CRT & Floppy", "Brassward Locksmith",
+        "Meridian Atlas", "Threshold Travel", "Collar & Bell", "Lead & Tin Figures",
+        "Oddment House", "Strata & Shell", "Cranial & Chrome", "Cog & Spring",
+        "Vial & Dew", "Lantern Quarter", "Glasswork & Sons", "Aetherbound Outfitters",
+    ],
+    district_prefixes: [
+        "Veyra", "Oakhaven", "Marrow", "Siltwater", "Linden", "Corbel",
+        "Bellway", "Halcyon", "Tideglass", "Bracken", "cinderhill", "Kestrel",
+        "Ambergris", "Saltwick", "Ferngate", "Northmere",
+    ],
+)

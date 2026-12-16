@@ -1,0 +1,57 @@
+   Compiling uf_world v0.1.0 (C:\Users\ahmet\OneDrive\Resimler\From Loneliness - Kopya\crates\uf_world)
+*** IR Dump Before CodeGen Prepare (codegenprepare) ***
+; Function Attrs: noinline uwtable
+define void @_RNvNtCsdVrJSuytOt6_8uf_world11paper_score13animate_notes(ptr noalias nofree noundef align 8 dereferenceable(48) %0, ptr noalias nofree noundef readonly align 8 captures(address, read_provenance) dereferenceable(248) %1, ptr noalias nofree noundef readonly align 8 captures(none) dead_on_return dereferenceable(24) %2, float noundef %3, i8 noundef %4) unnamed_addr #6 !dbg !45691 !guid !45694 {
+  %6 = alloca [12 x i8], align 4
+  %7 = icmp eq i8 %4, 0, !dbg !45695
+  %8 = select i1 %7, i64 6, i64 12, !dbg !45695
+  %9 = getelementptr inbounds nuw i8, ptr %6, i64 4
+  %10 = getelementptr inbounds nuw i8, ptr %6, i64 8
+  %11 = fmul float %3, 1.800000e-01
+  br label %12, !dbg !45696
+
+12:                                               ; preds = %5, %12
+  %13 = phi ptr [ @anon.9c20ac118ca0384db88b56c3a4983fa1.215, %5 ], [ %44, %12 ]
+  %14 = phi i64 [ 0, %5 ], [ %43, %12 ]
+  %15 = udiv i64 %14, 3, !dbg !45699
+  %16 = mul nsw i64 %15, -3, !dbg !45699
+  %17 = tail call noundef float @_RNvNtCsdVrJSuytOt6_8uf_world11paper_score13note_envelope(float noundef %3, ptr noalias nofree noundef readonly align 4 captures(address, read_provenance) dereferenceable(16) %13), !dbg !45701
+  %18 = fmul float %17, 1.800000e-01, !dbg !45703
+  %19 = fadd float %18, 4.000000e-02, !dbg !45703
+  %20 = and i64 %14, 1, !dbg !45705
+  %21 = icmp eq i64 %20, 0, !dbg !45705
+  %22 = add i64 %14, %16, !dbg !45707
+  %23 = uitofp nneg i64 %22 to float, !dbg !45707
+  %24 = fmul nnan float %23, 2.200000e+00, !dbg !45707
+  %25 = fadd nnan float %24, 4.000000e+00, !dbg !45707
+  %26 = fneg nnan float %25, !dbg !45707
+  %27 = select nnan i1 %21, float %26, float %25, !dbg !45707
+  %28 = fadd float %27, 1.600000e+01, !dbg !45707
+  %29 = uitofp nneg i64 %14 to float, !dbg !45709
+  %30 = fmul nnan float %29, 1.450000e+00, !dbg !45709
+  %31 = fadd float %30, 6.000000e+00, !dbg !45709
+  call void @llvm.lifetime.start.p0(ptr nonnull %6), !dbg !45711
+  %32 = tail call noundef float @_RNvCs46x119IAz3k_11gen_terrain6height(ptr noalias nofree noundef readonly align 8 captures(address, read_provenance) dereferenceable(248) %1, ptr noalias nofree noundef readonly align 8 captures(none) dereferenceable(24) %2, float noundef %28, float noundef %31), !dbg !45711
+  %33 = fadd float %32, %19, !dbg !45711
+  %34 = fadd float %33, 3.500000e-01, !dbg !45711
+  store float %28, ptr %6, align 4, !dbg !45713, !alias.scope !45716
+  store float %34, ptr %9, align 4, !dbg !45713, !alias.scope !45716
+  store float %31, ptr %10, align 4, !dbg !45713, !alias.scope !45716
+  %35 = fcmp ogt float %17, 8.000000e-02, !dbg !45719
+  %36 = select i1 %35, i32 16762690, i32 1709860, !dbg !45719
+  %37 = select i1 %35, i8 15, i8 24, !dbg !45719
+  %38 = fmul float %17, 1.500000e-01, !dbg !45721
+  %39 = fadd float %38, 5.200000e-01, !dbg !45721
+  %40 = fadd float %11, %29, !dbg !45721
+  %41 = tail call noundef float @llvm.sin.f32(float %40), !dbg !45723
+  %42 = fmul float %41, 2.000000e-01, !dbg !45721
+  call void @_RNvNtCsdVrJSuytOt6_8uf_world11paper_score13engraved_note(ptr noalias nofree noundef align 8 dereferenceable(48) %0, ptr noalias nofree noundef align 4 captures(address) dereferenceable(12) %6, float noundef %39, float noundef %42, i32 noundef %36, i8 noundef %37, i1 noundef zeroext %21), !dbg !45721
+  call void @llvm.lifetime.end.p0(ptr nonnull %6), !dbg !45726
+  %43 = add nuw nsw i64 %14, 1, !dbg !45727
+  %44 = getelementptr i8, ptr %13, i64 16, !dbg !45727
+  %45 = icmp samesign ult i64 %43, %8, !dbg !45727
+  br i1 %45, label %12, label %46, !dbg !45696
+
+46:                                               ; preds = %12
+  ret void, !dbg !45731
+}

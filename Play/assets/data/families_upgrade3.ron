@@ -1,0 +1,47 @@
+(version:1, families:[
+    // F-217..F-228: 12 Liminal Space Universes (L-01..L-12, Z18)
+    (id:217, name:"Pool Halls",             kind:Rooms, strange:0.36, style:0, sky:0xc8dde6, mist:0xe3f1f5, earth:0xcfdce0, leaf:0x66b2b8, accent:0x7fd8e0, fog:0.016, weather:0, weight:1.0),
+    (id:218, name:"Night Corridors",        kind:Rooms, strange:0.38, style:0, sky:0x2b2d36, mist:0x8a8272, earth:0x8f7a5b, leaf:0x5c6652, accent:0xffe4a8, fog:0.018, weather:0, weight:1.0),
+    (id:219, name:"Closed Mall",            kind:Rooms, strange:0.34, style:0, sky:0x364354, mist:0xb8c4cc, earth:0xc4bfb6, leaf:0x4e7a5a, accent:0xf5c87a, fog:0.014, weather:0, weight:1.0),
+    (id:220, name:"School at Night",        kind:Rooms, strange:0.35, style:0, sky:0x1b2438, mist:0x7a8a9c, earth:0xb3afa4, leaf:0x4d6b5e, accent:0xffe69c, fog:0.016, weather:0, weight:1.0),
+    (id:221, name:"Waiting Rooms",          kind:Rooms, strange:0.32, style:0, sky:0x7a96a3, mist:0xd6e0e0, earth:0xc9c6bd, leaf:0x52807a, accent:0xf2795c, fog:0.015, weather:0, weight:1.0),
+    (id:222, name:"Parking Levels",         kind:Rooms, strange:0.40, style:0, sky:0x1e2229, mist:0x5c6169, earth:0x666a70, leaf:0x4a5259, accent:0xffc24d, fog:0.020, weather:2, weight:1.0),
+    (id:223, name:"Airport Gate 4AM",       kind:Rooms, strange:0.36, style:0, sky:0x141e33, mist:0x4e5f7a, earth:0x586273, leaf:0x435263, accent:0x78c7ff, fog:0.014, weather:0, weight:1.0),
+    (id:224, name:"Night Laundromat",       kind:Rooms, strange:0.34, style:0, sky:0x192330, mist:0x8fa8a6, earth:0xb8bdb8, leaf:0x6b8f8c, accent:0xe3ffd4, fog:0.015, weather:0, weight:1.0),
+    (id:225, name:"Endless Stairwells",     kind:Rooms, strange:0.45, style:0, sky:0x2b2e33, mist:0x82878c, earth:0x949699, leaf:0x5c6369, accent:0xebb842, fog:0.017, weather:0, weight:1.0),
+    (id:226, name:"Office After Hours",     kind:Rooms, strange:0.36, style:0, sky:0x1c2536, mist:0x788291, earth:0x7a7e85, leaf:0x54636e, accent:0xd6e8d0, fog:0.016, weather:0, weight:1.0),
+    (id:227, name:"Rooftop Dawn",           kind:Dune,  strange:0.32, style:0, sky:0x6d82a3, mist:0xf2ccb8, earth:0x7c7f82, leaf:0x5c6970, accent:0xffba7a, fog:0.016, weather:1, weight:1.0),
+    (id:228, name:"Empty Suburbia",         kind:Dune,  strange:0.34, style:0, sky:0x3c5278, mist:0xd9b5a3, earth:0x587a4a, leaf:0x3f6e40, accent:0xffc46b, fog:0.013, weather:1, weight:1.0),
+
+    // F-229..F-236: 8 Liminal Parks (Z19)
+    (id:229, name:"Fog Playground",         kind:Dune,  strange:0.32, style:0, sky:0x788ea3, mist:0xdce6eb, earth:0x7d6558, leaf:0x4b7047, accent:0xe0895e, fog:0.024, weather:1, weight:1.0),
+    (id:230, name:"Endless Lawn",           kind:Dune,  strange:0.30, style:0, sky:0x7ba3bf, mist:0xedf2eb, earth:0x598c4a, leaf:0x3f7539, accent:0xffd885, fog:0.011, weather:0, weight:1.0),
+    (id:231, name:"Night Fountain Plaza",   kind:Dune,  strange:0.34, style:0, sky:0x131d36, mist:0x4f6482, earth:0x686b70, leaf:0x36593d, accent:0x9ce3ff, fog:0.015, weather:0, weight:1.0),
+    (id:232, name:"Carousel at Dusk",       kind:Dune,  strange:0.35, style:0, sky:0x4f4e78, mist:0xf0b297, earth:0x69594c, leaf:0x446b42, accent:0xffcf6e, fog:0.014, weather:1, weight:1.0),
+    (id:233, name:"Paddle Boat Pond",       kind:Dune,  strange:0.28, style:0, sky:0x69859c, mist:0xd4e2e6, earth:0x5b6b50, leaf:0x447549, accent:0xf2a65a, fog:0.018, weather:6, weight:1.0),
+    (id:234, name:"Empty Sports Park",      kind:Dune,  strange:0.30, style:0, sky:0x85a9c4, mist:0xedece6, earth:0x4f7848, leaf:0x436942, accent:0xe3624b, fog:0.009, weather:0, weight:1.0),
+    (id:235, name:"Rainy Park Pavilion",    kind:Dune,  strange:0.32, style:0, sky:0x4e5f70, mist:0xaab8c2, earth:0x545952, leaf:0x39663d, accent:0xffc778, fog:0.019, weather:2, weight:1.0),
+    (id:236, name:"Winter Silent Park",     kind:Dune,  strange:0.38, style:0, sky:0x7892ab, mist:0xedf2f7, earth:0xe1e8ed, leaf:0x4f636b, accent:0x9bd4eb, fog:0.016, weather:5, weight:1.0),
+
+    // F-237..F-239: 3 Chess Universes (C-GIANT, C-TINY, C-MIXED, Z20)
+    (id:237, name:"Colossal Chess Valley",  kind:Dune,  strange:0.55, style:0, sky:0x5f8ab5, mist:0xf2e6d5, earth:0xd9ceb8, leaf:0x2e2a29, accent:0xc9a059, fog:0.007, weather:0, weight:1.0),
+    (id:238, name:"Boxwood Pebble Shore",   kind:Dune,  strange:0.58, style:0, sky:0x6c9cc4, mist:0xf7e9d2, earth:0xcfa972, leaf:0x3a2d24, accent:0x5ec9db, fog:0.008, weather:6, weight:1.0),
+    (id:239, name:"Two-Scale Chessboard",   kind:Dune,  strange:0.64, style:0, sky:0x486285, mist:0xe0d1c5, earth:0x8f877d, leaf:0x2b292e, accent:0xe3b868, fog:0.009, weather:0, weight:1.0),
+
+    // F-240..F-242: 3 Space-Only Universes (Z21)
+    (id:240, name:"Ringed Giant Reach",     kind:Void,  strange:0.52, style:0, sky:0x060a17, mist:0x2a456e, earth:0x7d6552, leaf:0x9e8268, accent:0xffc475, fog:0.001, weather:0, weight:1.0),
+    (id:241, name:"Binary Nebula Expanse",  kind:Void,  strange:0.58, style:0, sky:0x0a0718, mist:0x592e4f, earth:0x4e6e8a, leaf:0x6e94a8, accent:0x68e3ff, fog:0.001, weather:0, weight:1.0),
+    (id:242, name:"Ice-Moon Archipelago",   kind:Void,  strange:0.54, style:0, sky:0x070d1c, mist:0x365b78, earth:0xa6bcc7, leaf:0x7ea1b5, accent:0x9ef0ff, fog:0.001, weather:0, weight:1.0),
+
+    // F-243: Paper-Score World (Z22)
+    (id:243, name:"Paper-Score Symphony",   kind:Dune,  strange:0.42, style:0, sky:0x2b3e5c, mist:0xf2d9b6, earth:0xeadcc2, leaf:0x8a7558, accent:0xffc254, fog:0.010, weather:0, weight:1.1),
+
+    // F-244..F-247: Architecture & Real-Scale Industrial Cities (Z14, Z17)
+    (id:244, name:"Grand Architecture Capital", kind:Urban, strange:0.25, style:0, sky:0x689cd1, mist:0xf5e8d5, earth:0xbdb3a4, leaf:0x4e754a, accent:0xd4a45c, fog:0.008, weather:1, weight:1.0),
+    (id:245, name:"Clockwork Grand City",       kind:Urban, strange:0.38, style:0, sky:0x5e4a44, mist:0xf0c99e, earth:0x5c4f44, leaf:0x785c3a, accent:0xf0b248, fog:0.010, weather:1, weight:1.0),
+    (id:246, name:"Dieselpunk Iron Harbor",     kind:Urban, strange:0.44, style:0, sky:0x252d3b, mist:0x7a746c, earth:0x363a42, leaf:0x4c5259, accent:0xffa042, fog:0.014, weather:2, weight:1.0),
+    (id:247, name:"Solarpunk Canopy Spire",     kind:Urban, strange:0.32, style:0, sky:0x57a6db, mist:0xeaf7ea, earth:0x75856c, leaf:0x429152, accent:0x66e8cc, fog:0.007, weather:1, weight:1.0),
+
+    // F-248: Rare Fractal Family (Z24 / Decision #47, <= 1% share)
+    (id:248, name:"Mandelbulb Spire",       kind:Dune,  strange:0.72, style:0, sky:0x2f4b70, mist:0xd9c7b8, earth:0x685c52, leaf:0x4a7378, accent:0xe3b468, fog:0.008, weather:0, weight:0.75),
+])

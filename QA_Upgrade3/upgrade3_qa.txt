@@ -1,0 +1,12 @@
+UNFOUND UPGRADE PACK 3 — PROGRAMMATIC QA SUITE (Z30)
+[1] families_arrival_route: checked=248 bad=0
+[2] biomes_4_to_12_and_shares: ok=true
+[3] room_distinctness=1.0000 (>=0.95) building_distinctness=1.0000 (>=0.90)
+[4] commerce_240: ean_bad=0 nutrition_bad=0 meat_alcohol_bad=0
+[5] items_catalog=124 (>=120) item_dna_distinctness=1.0000
+[6] liminal_F217_228: out_of_band_or_flicker=0
+[7] memory_windows_Z23: face_leaks=0 word_leaks=0 x46_excluded=true
+[8] audio_Z28: bedroom_rt60=0.537s pool_rt60=6.000s doppler=1.036 air_lpf=4265Hz ok=true
+[9] stock_objects_Z29: archetypes=10 bad=0
+[10] anomalies_Z25: leaves=760 log10_bound=86.24 (>=80) mem_win_leaks=0
+OVERALL RESULT: PASS (all 10 Z30 suites passed)

@@ -1,0 +1,82 @@
+(
+version: 1,
+archetypes: [
+    // Istanbul & Eastern Mediterranean (64..=72)
+    (id:64,  name:"Bosphorus Ottoman Dome Hall",    floors_min:4,  floors_max:7,  floor_h:4.2, roof:6,  win:6,  door:13, mat:52,  trim:74,  roof_mat:78,  enterable:true,  twisted:false, overhang:0.2,  style_ov:None),
+    (id:65,  name:"Banded Brick-Stone Mansion",     floors_min:3,  floors_max:5,  floor_h:3.6, roof:2,  win:4,  door:15, mat:34,  trim:42,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.35, style_ov:None),
+    (id:66,  name:"Wooden Yali Waterfront House",   floors_min:2,  floors_max:3,  floor_h:3.3, roof:2,  win:3,  door:15, mat:54,  trim:60,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.45, style_ov:None),
+    (id:67,  name:"Levantine Twin Bay Tower",       floors_min:6,  floors_max:10, floor_h:3.5, roof:5,  win:7,  door:13, mat:41,  trim:48,  roof_mat:73,  enterable:false, twisted:false, overhang:0.1,  style_ov:None),
+    (id:68,  name:"Red-Stone Harbor Bastion",       floors_min:5,  floors_max:8,  floor_h:4.0, roof:3,  win:19, door:13, mat:35,  trim:40,  roof_mat:40,  enterable:false, twisted:false, overhang:0.0,  style_ov:None),
+    (id:69,  name:"Mediterranean Whitewashed Villa",floors_min:2,  floors_max:4,  floor_h:3.2, roof:1,  win:3,  door:15, mat:48,  trim:44,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.25, style_ov:None),
+    (id:70,  name:"Palm Promenade Mid-Rise",        floors_min:5,  floors_max:8,  floor_h:3.2, roof:9,  win:9,  door:5,  mat:49,  trim:77,  roof_mat:46,  enterable:true,  twisted:false, overhang:0.15, style_ov:None),
+    (id:71,  name:"Terracotta Marina Colonnade",    floors_min:2,  floors_max:4,  floor_h:3.4, roof:2,  win:6,  door:14, mat:50,  trim:42,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.3,  style_ov:None),
+    (id:72,  name:"Coastal Lighthouse Tower",       floors_min:7,  floors_max:11, floor_h:3.6, roof:5,  win:19, door:13, mat:48,  trim:67,  roof_mat:74,  enterable:false, twisted:false, overhang:0.0,  style_ov:None),
+    // Tokyo & High-Density East Asian (73..=76)
+    (id:73,  name:"Shinjuku Setback Glass Tower",   floors_min:22, floors_max:42, floor_h:3.6, roof:11, win:9,  door:14, mat:80,  trim:67,  roof_mat:83,  enterable:false, twisted:false, overhang:0.0,  style_ov:None),
+    (id:74,  name:"Ceramic Tile Narrow Block",      floors_min:6,  floors_max:12, floor_h:3.1, roof:9,  win:8,  door:5,  mat:88,  trim:77,  roof_mat:46,  enterable:true,  twisted:false, overhang:0.1,  style_ov:None),
+    (id:75,  name:"Neon Capsule Micro-Tower",       floors_min:8,  floors_max:14, floor_h:2.9, roof:11, win:20, door:5,  mat:46,  trim:133, roof_mat:67,  enterable:false, twisted:false, overhang:0.15, style_ov:None),
+    (id:76,  name:"Station Department Store",       floors_min:7,  floors_max:11, floor_h:4.2, roof:9,  win:9,  door:14, mat:45,  trim:77,  roof_mat:135, enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    // New York & North American Skyline (77..=80)
+    (id:77,  name:"Art Deco Setback Skyscraper",    floors_min:26, floors_max:52, floor_h:3.7, roof:5,  win:9,  door:14, mat:41,  trim:74,  roof_mat:74,  enterable:false, twisted:false, overhang:0.0,  style_ov:None),
+    (id:78,  name:"Curtain-Wall Financial Tower",   floors_min:30, floors_max:60, floor_h:3.8, roof:11, win:9,  door:14, mat:80,  trim:67,  roof_mat:83,  enterable:false, twisted:false, overhang:0.0,  style_ov:None),
+    (id:79,  name:"Stoop Brownstone Rowhouse",      floors_min:4,  floors_max:5,  floor_h:3.3, roof:3,  win:4,  door:15, mat:39,  trim:42,  roof_mat:89,  enterable:true,  twisted:false, overhang:0.15, style_ov:None),
+    (id:80,  name:"Cast-Iron SoHo Loft",           floors_min:5,  floors_max:8,  floor_h:4.0, roof:3,  win:6,  door:14, mat:68,  trim:67,  roof_mat:89,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    // Paris & Continental Boulevard (81..=84)
+    (id:81,  name:"Haussmann Mansard Block",        floors_min:5,  floors_max:7,  floor_h:3.4, roof:7,  win:5,  door:15, mat:41,  trim:42,  roof_mat:78,  enterable:true,  twisted:false, overhang:0.12, style_ov:None),
+    (id:82,  name:"Iron-Laced Grand Pavilion",      floors_min:4,  floors_max:6,  floor_h:4.1, roof:6,  win:6,  door:13, mat:41,  trim:68,  roof_mat:80,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    (id:83,  name:"Parisian Corner Patisserie",     floors_min:4,  floors_max:6,  floor_h:3.3, roof:7,  win:5,  door:15, mat:42,  trim:74,  roof_mat:78,  enterable:true,  twisted:false, overhang:0.1,  style_ov:None),
+    (id:84,  name:"Glass Passage Arcade",           floors_min:2,  floors_max:3,  floor_h:4.5, roof:8,  win:9,  door:14, mat:42,  trim:74,  roof_mat:80,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    // London & Victorian Brick (85..=88)
+    (id:85,  name:"Georgian Brick Terrace",         floors_min:4,  floors_max:5,  floor_h:3.2, roof:2,  win:4,  door:15, mat:33,  trim:42,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    (id:86,  name:"Victorian Red-Clay Clocktower",  floors_min:8,  floors_max:14, floor_h:3.7, roof:5,  win:7,  door:13, mat:34,  trim:41,  roof_mat:44,  enterable:false, twisted:false, overhang:0.1,  style_ov:None),
+    (id:87,  name:"Thames Warehouse Loft",          floors_min:5,  floors_max:7,  floor_h:3.6, roof:2,  win:4,  door:16, mat:34,  trim:68,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    (id:88,  name:"Canary Glass Cylinder",          floors_min:20, floors_max:36, floor_h:3.7, roof:11, win:9,  door:14, mat:80,  trim:82,  roof_mat:80,  enterable:false, twisted:true,  overhang:0.0,  style_ov:None),
+    // Venice & Canal Palazzi (89..=92)
+    (id:89,  name:"Venetian Gothic Palazzo",        floors_min:3,  floors_max:5,  floor_h:3.8, roof:2,  win:6,  door:13, mat:50,  trim:42,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.15, style_ov:None),
+    (id:90,  name:"Salt-Washed Canal Townhouse",    floors_min:3,  floors_max:4,  floor_h:3.1, roof:2,  win:3,  door:15, mat:49,  trim:41,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    (id:91,  name:"Campanile Red Brick Spire",      floors_min:9,  floors_max:12, floor_h:3.9, roof:5,  win:6,  door:13, mat:33,  trim:42,  roof_mat:73,  enterable:false, twisted:false, overhang:0.0,  style_ov:None),
+    (id:92,  name:"Arched Boathouse Arcade",        floors_min:1,  floors_max:2,  floor_h:3.8, roof:1,  win:6,  door:14, mat:34,  trim:41,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.3,  style_ov:None),
+    // Cairo & North African Sandstone (93..=96)
+    (id:93,  name:"Carved Limestone Mashrabiya",    floors_min:4,  floors_max:7,  floor_h:3.5, roof:3,  win:2,  door:15, mat:41,  trim:55,  roof_mat:41,  enterable:true,  twisted:false, overhang:0.35, style_ov:None),
+    (id:94,  name:"Stepped Ochre Courtyard",        floors_min:3,  floors_max:5,  floor_h:3.3, roof:3,  win:2,  door:13, mat:40,  trim:85,  roof_mat:40,  enterable:true,  twisted:false, overhang:0.1,  style_ov:None),
+    (id:95,  name:"Grand Arcade Bazaar Hall",       floors_min:2,  floors_max:3,  floor_h:4.4, roof:6,  win:6,  door:14, mat:41,  trim:74,  roof_mat:41,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    (id:96,  name:"Modern Sandstone Residence",     floors_min:7,  floors_max:12, floor_h:3.2, roof:9,  win:8,  door:5,  mat:49,  trim:41,  roof_mat:46,  enterable:false, twisted:false, overhang:0.2,  style_ov:None),
+    // Kyoto & Timber Pagodas (97..=100)
+    (id:97,  name:"Cedar Machiya Townhouse",        floors_min:2,  floors_max:2,  floor_h:3.0, roof:1,  win:2,  door:15, mat:54,  trim:55,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.45, style_ov:None),
+    (id:98,  name:"Five-Tier Timber Pagoda",        floors_min:5,  floors_max:5,  floor_h:3.8, roof:5,  win:2,  door:13, mat:55,  trim:74,  roof_mat:44,  enterable:false, twisted:false, overhang:0.75, style_ov:None),
+    (id:99,  name:"Bamboo Courtyard Teahouse",      floors_min:1,  floors_max:2,  floor_h:3.1, roof:1,  win:2,  door:15, mat:64,  trim:54,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.4,  style_ov:None),
+    (id:100, name:"Plaster Kura Storehouse",        floors_min:2,  floors_max:3,  floor_h:3.4, roof:1,  win:19, door:16, mat:48,  trim:44,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.2,  style_ov:None),
+    // Rio & Coastal Terraces (101..=103)
+    (id:101, name:"Copacabana White High-Rise",     floors_min:12, floors_max:22, floor_h:3.2, roof:9,  win:9,  door:5,  mat:48,  trim:77,  roof_mat:46,  enterable:false, twisted:false, overhang:0.3,  style_ov:None),
+    (id:102, name:"Hillside Pastel Rowhouse",       floors_min:2,  floors_max:4,  floor_h:3.0, roof:2,  win:3,  door:15, mat:50,  trim:48,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.2,  style_ov:None),
+    (id:103, name:"Concrete Modernist Pavilion",    floors_min:3,  floors_max:5,  floor_h:3.8, roof:10, win:9,  door:14, mat:46,  trim:83,  roof_mat:46,  enterable:true,  twisted:false, overhang:0.65, style_ov:None),
+    // Prague & Gothic Spires (104..=106)
+    (id:104, name:"Baroque Painted Townhouse",      floors_min:4,  floors_max:5,  floor_h:3.4, roof:2,  win:4,  door:15, mat:50,  trim:48,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.15, style_ov:None),
+    (id:105, name:"Twin-Spire Gothic Guildhall",    floors_min:6,  floors_max:9,  floor_h:3.9, roof:5,  win:7,  door:13, mat:41,  trim:42,  roof_mat:73,  enterable:false, twisted:false, overhang:0.0,  style_ov:None),
+    (id:106, name:"Copper-Domed Hallway House",     floors_min:4,  floors_max:6,  floor_h:3.5, roof:6,  win:5,  door:15, mat:49,  trim:73,  roof_mat:73,  enterable:true,  twisted:false, overhang:0.1,  style_ov:None),
+    // Amsterdam Gable Canals (107..=109)
+    (id:107, name:"Narrow Step-Gable Canal House",  floors_min:4,  floors_max:5,  floor_h:3.2, roof:2,  win:4,  door:15, mat:33,  trim:48,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.05, style_ov:None),
+    (id:108, name:"Bell-Gable Brick Warehouse",     floors_min:4,  floors_max:6,  floor_h:3.4, roof:2,  win:4,  door:16, mat:34,  trim:48,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    (id:109, name:"Corner Brick Brown Cafe",        floors_min:3,  floors_max:4,  floor_h:3.1, roof:2,  win:3,  door:14, mat:33,  trim:55,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.1,  style_ov:None),
+    // Hong Kong, Seoul & High-Density Asia (110..=114)
+    (id:110, name:"Pencil-Thin Skyscraper",         floors_min:28, floors_max:56, floor_h:3.2, roof:11, win:9,  door:14, mat:80,  trim:67,  roof_mat:46,  enterable:false, twisted:false, overhang:0.0,  style_ov:None),
+    (id:111, name:"Cantilever Neon Arcade Sign",    floors_min:6,  floors_max:12, floor_h:3.3, roof:9,  win:20, door:5,  mat:46,  trim:133, roof_mat:46,  enterable:true,  twisted:false, overhang:0.4,  style_ov:None),
+    (id:112, name:"Hillside Escalator Terrace",     floors_min:5,  floors_max:10, floor_h:3.4, roof:10, win:9,  door:14, mat:45,  trim:77,  roof_mat:137, enterable:false, twisted:false, overhang:0.25, style_ov:None),
+    (id:113, name:"Hanok Curved-Tile Courtyard",    floors_min:1,  floors_max:2,  floor_h:3.2, roof:1,  win:2,  door:15, mat:54,  trim:48,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.5,  style_ov:None),
+    (id:114, name:"Lotte Terraced Glass Tower",     floors_min:24, floors_max:48, floor_h:3.6, roof:5,  win:9,  door:14, mat:81,  trim:82,  roof_mat:83,  enterable:false, twisted:true,  overhang:0.0,  style_ov:None),
+    // Lisbon, Marrakech, Reykjavik, Cusco, Singapore, Sydney, Florence, Edinburgh (115..=127)
+    (id:115, name:"Azulejo Tiled Lisbon House",     floors_min:4,  floors_max:6,  floor_h:3.3, roof:2,  win:3,  door:15, mat:87,  trim:48,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.15, style_ov:None),
+    (id:116, name:"Pombaline Stone Quarter",        floors_min:4,  floors_max:5,  floor_h:3.5, roof:2,  win:4,  door:14, mat:42,  trim:41,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    (id:117, name:"Red-Ochre Medina Riad",          floors_min:2,  floors_max:3,  floor_h:3.4, roof:3,  win:2,  door:15, mat:35,  trim:85,  roof_mat:35,  enterable:true,  twisted:false, overhang:0.2,  style_ov:None),
+    (id:118, name:"Tile-Inlaid Fountain Gate",      floors_min:2,  floors_max:3,  floor_h:4.2, roof:6,  win:6,  door:13, mat:86,  trim:74,  roof_mat:87,  enterable:false, twisted:false, overhang:0.0,  style_ov:None),
+    (id:119, name:"Corrugated Iron Nordic House",   floors_min:2,  floors_max:3,  floor_h:2.9, roof:1,  win:3,  door:15, mat:70,  trim:48,  roof_mat:70,  enterable:true,  twisted:false, overhang:0.15, style_ov:None),
+    (id:120, name:"Basalt & Timber Cultural Hall",  floors_min:3,  floors_max:5,  floor_h:4.0, roof:10, win:9,  door:14, mat:38,  trim:55,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.35, style_ov:None),
+    (id:121, name:"Inca Cyclopean Base House",      floors_min:2,  floors_max:3,  floor_h:3.3, roof:1,  win:3,  door:15, mat:40,  trim:48,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.2,  style_ov:None),
+    (id:122, name:"Colonial Wooden Balcony",        floors_min:2,  floors_max:3,  floor_h:3.4, roof:2,  win:3,  door:15, mat:48,  trim:55,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.55, style_ov:None),
+    (id:123, name:"Skygarden Biophilic Tower",      floors_min:20, floors_max:38, floor_h:3.7, roof:10, win:9,  door:14, mat:80,  trim:137, roof_mat:137, enterable:false, twisted:false, overhang:0.3,  style_ov:None),
+    (id:124, name:"Two-Story Peranakan Shophouse",  floors_min:2,  floors_max:3,  floor_h:3.5, roof:2,  win:3,  door:15, mat:50,  trim:85,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.35, style_ov:None),
+    (id:125, name:"Sail-Vaulted Harbor Hall",       floors_min:3,  floors_max:4,  floor_h:4.8, roof:6,  win:9,  door:14, mat:88,  trim:42,  roof_mat:88,  enterable:false, twisted:false, overhang:0.45, style_ov:None),
+    (id:126, name:"Florentine Striped Baptistery",  floors_min:4,  floors_max:6,  floor_h:4.1, roof:6,  win:6,  door:13, mat:42,  trim:44,  roof_mat:87,  enterable:true,  twisted:false, overhang:0.0,  style_ov:None),
+    (id:127, name:"Grey Sandstone Tenement",        floors_min:5,  floors_max:7,  floor_h:3.3, roof:2,  win:4,  door:15, mat:41,  trim:38,  roof_mat:44,  enterable:true,  twisted:false, overhang:0.05, style_ov:None),
+]
+)

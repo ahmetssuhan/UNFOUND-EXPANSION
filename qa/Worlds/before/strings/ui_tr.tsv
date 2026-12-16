@@ -1,0 +1,501 @@
+Language / Dil	Dil / Language
+Subtitles	Altyazılar
+Voice volume	Konuşma sesi
+Sound effects	Ses efektleri
+Quality	Görüntü kalitesi
+Render scale	Çözünürlük ölçeği
+Adaptive resolution	Dinamik çözünürlük
+Depth of field	Alan derinliği
+Film grain	Film grenleri
+Field of view	Görüş açısı
+Mouse sensitivity	Fare hassasiyeti
+Invert Y	Dikey ekseni ters çevir
+Head movement	Baş hareketi
+Reduced flicker	Titreşimleri azalt
+Color assist	Renk desteği
+Subtitle size	Altyazı boyutu
+Subtitle background	Altyazı arka planı
+Master volume	Genel ses
+Music	Müzik
+Ambience	Ortam sesi
+Interaction hints	Etkileşim ipuçları
+Fullscreen	Tam ekran
+Anomaly intensity	Anomali yoğunluğu
+High contrast HUD	Yüksek kontrastlı arayüz
+Real visual preset	Gerçekçi görünüm
+Presence mode	Varlık modu
+Randomness mode	Rastgelelik
+Controls	Tuş ayarları
+On	Açık
+Off	Kapalı
+Low	Düşük
+Medium	Orta
+High	Yüksek
+Cyan shift	Camgöbeği
+Muted	Soluk
+Observer	Gözlemci
+Gentle	Hafif
+Grounded	Dengeli
+Personal	Kişisel
+Shared	Paylaşımlı
+Pure chaos	Tam kaos
+Edit	Düzenle
+This key is reserved.	Bu tuş başka bir işlev için ayrılmış.
+Continue	Devam et
+Begin anew	Yeni yolculuk
+Journeys	Yolculuklar
+Settings	Ayarlar
+Quit	Çıkış
+Begin	Başla
+Resume	Devam et
+Atlas of Worlds	Dünyalar Atlası
+Photo mode	Fotoğraf modu
+Save and quit	Kaydet ve çık
+Paused	Duraklatıldı
+D-pad   Navigate       A   Select	Yön tuşları   Gezin       A   Seç
+Arrow keys   Navigate       Enter   Select	Yön tuşları   Gezin       Enter   Seç
+01   /   THE WARDROBE	01   /   GARDIROP
+B   Back	B   Geri
+Esc   Back	Esc   Geri
+Reset bindings	Varsayılan tuşlara dön
+Press a key	Bir tuşa bas
+Select an action, then press its new key. Escape cancels.	Bir eylem seç ve yeni tuşa bas. Esc ile iptal edebilirsin.
+Every journey keeps its own atlas.	Her yolculuğun kendi atlası vardır.
+Use left and right to adjust. Changes are saved automatically.	Sağ ve sol tuşlarıyla ayarla. Değişiklikler otomatik kaydedilir.
+The first page is still blank.	İlk sayfa hâlâ boş.
+<   Previous	<   Önceki
+Next   >	Sonraki   >
+Put down	Bırak
+Stand up	Ayağa kalk
+Open wardrobe	Gardırobu aç
+Open door	Kapıyı aç
+Try the handle	Kapı kolunu dene
+Sit	Otur
+Close drawer	Çekmeceyi kapat
+Open drawer	Çekmeceyi aç
+Inspect cup	Kupayı incele
+Step through	Geç
+Ascend one level	Bir kat yukarı çık
+Imagine	Hayal kur
+Listen	Dinle
+Wardrobe	Gardırop
+Exit door	Çıkış kapısı
+N   Next      M   Mutate	N   Sonraki      M   Değiştir
+PHOTO MODE	FOTOĞRAF MODU
+Focus	Odak
+Aperture	Diyafram
+Exposure	Pozlama
+Light Recipe	Işık
+Sun Elev	Güneş açısı
+Arrows   Adjust       H   Hide       Enter   Capture       Esc   Return	Yön tuşları   Ayarla       H   Gizle       Enter   Çek       Esc   Geri
+Forward	İleri
+Back	Geri
+Left	Sol
+Right	Sağ
+Up	Yukarı
+Down	Aşağı
+Jump / Rise	Zıpla / Yüksel
+Run	Koş
+Crouch / Dive	Çömel / Dal
+Interact	Etkileşim
+Atlas	Atlas
+Find threshold	Geçidi bul
+Room Zero	Sıfırıncı Oda
+The Other Side	Öteki Taraf
+Uncharted	Keşfedilmemiş
+The books had learned to float. The clock was counting the wrong way.	Kitaplar süzülmeyi öğrenmişti. Saat tersine işliyordu.
+I drifted between two kinds of night. The stars looked close enough to hold.	İki ayrı gecenin arasında süzüldüm. Yıldızlar, uzansam tutabileceğim kadar yakındı.
+I could see my own shadow from the other side of the page.	Sayfanın öbür yanından kendi gölgemi görebiliyordum.
+I tried to count the windows. I lost my place in the clouds.	Pencereleri saymaya çalıştım. Bulutların arasında sayıyı unuttum.
+For a moment the light fell just as it did on my floor.	Işık bir anlığına tıpkı odamdaki gibi yere düştü.
+I stopped to listen. The silence had changed its pitch.	Durup dinledim. Sessizliğin tonu değişmişti.
+I watched the dust drift toward the light. Some of it followed me.	Tozun ışığa doğru süzülüşünü izledim. Birazı peşime takıldı.
+I had forgotten how far I could see.	Ne kadar uzağı görebildiğimi unutmuşum.
+The colors felt familiar. I stayed until they changed.	Renkler tanıdıktı. Değişene kadar kaldım.
+I wrote the name down before the details could slip away.	Ayrıntılar aklımdan uçup gitmeden adını yazdım.
+Hands	Eller
+1: Hand Lamp	1  El feneri
+2: Camera	2  Fotoğraf makinesi
+3: Umbrella	3  Şemsiye
+4: Compass	4  Pusula
+5: Chalk	5  Tebeşir
+6: Radio	6  Radyo
+7: Paraglider	7  Yamaç paraşütü
+8: Grapple Line	8  Kancalı ip
+9: Brass Spyglass	9  Pirinç dürbün
+10: Prism Lens	10  Prizma mercek
+11: Tuning Fork	11  Diyapazon
+12: Pocket Sundial	12  Cep güneş saati
+13: Sandglass	13  Kum saati
+14: Lodestone	14  Mıknatıs taşı
+15: Scale Prism	15  Ölçek prizması
+16: Mirror Shard	16  Ayna parçası
+17: Paper Kite	17  Kâğıt uçurtma
+18: Sketch Journal	18  Eskiz defteri
+19: Seed Pouch	19  Tohum kesesi
+20: Harbor Lantern	20  Liman feneri
+shrine	tapınak
+coral arch	mercan kemeri
+mushroom ring	mantar halkası
+hollow	oyuk
+glitch tree	bozuk ağaç
+event horizon	olay ufku
+page corner	sayfa köşesi
+express lift	hızlı asansör
+clock	saat
+television	televizyon
+arcade	atari salonu
+lift	asansör
+mirror	ayna
+geode	kristal kovuğu
+rift	yarık
+Incompatible save version or corrupt journey.	Kayıt sürümü uyumsuz veya yolculuk kaydı bozuk.
+The old room is sealed. No intact checkpoint remains.	İlk oda mühürlendi. Sağlam bir kayıt noktası kalmadı.
+This threshold has closed.	Bu geçit kapandı.
+The wardrobe must open first.	Önce gardırop açılmalı.
+Shaders and world recipes updated.	Gölgelendiriciler ve dünya ayarları güncellendi.
+Shader error. Previous version retained.	Gölgelendirici hatası. Önceki sürüm korundu.
+Voice archive	Replik arşivi
+ENGLISH AUDIO	İNGİLİZCE SES
+TEXT ONLY	YALNIZCA METİN
+Play	Dinle
+Stop	Durdur
+Original	Ana kayıt
+Mother	Anne
+Boy	Genç
+Alternate	Alternatif
+The battery is flat.	Telefonun şarjı bitti.
+Press Enter to play	Dinlemek için Enter
+Left / Right   Line       Up / Down   Take       Enter   Play or stop	Sol / Sağ   Replik       Yukarı / Aşağı   Kayıt       Enter   Dinle veya durdur
+The recording is not ready yet.	Bu repliğin ses kaydı henüz hazır değil.
+Hang from bar	Bara asıl
+Let go	Bırak
+Pixelwild	Piksel Yabanı
+Isekai Grove	İsekai Korusu
+Neonsprawl	Neon Kent
+Ashfall	Kül Yağmuru
+Brasshaven	Pirinç Limanı
+Skypiercer	Gökdelen
+Mirrorrooms	Aynalı Odalar
+Cosmos	Kozmos
+Flatlands	Düz Diyarlar
+Lantern Marsh	Fener Bataklığı
+Glass Desert	Cam Çölü
+Bioluminescent Caverns	Işıldayan Mağaralar
+Cloud Ocean	Bulut Okyanusu
+Frozen Moment	Donmuş An
+Coral Metropolis	Mercan Metropolü
+Autumn Infinite	Sonsuz Sonbahar
+Salt Mirror Flats	Tuz Aynası
+Volcanic Garden	Volkan Bahçesi
+Tundra Aurora	Tundra Işıkları
+Meadow of Giants	Devler Çayırı
+Fungal Megaforest	Mantar Ormanı
+Canyon Labyrinth	Kanyon Labirenti
+Library Without End	Sonsuz Kütüphane
+Floating Venice	Yüzen Venedik
+Brutalist Megastructure	Brütalist Dev Yapı
+Rooftop Ocean	Çatılar Okyanusu
+Night Market Endless	Sonsuz Gece Pazarı
+Ivory Utopia	Fildişi Ütopya
+Mountain Monastery Chains	Dağ Manastırları
+Abandoned Mall Infinity	Terk Edilmiş AVM
+Train World	Tren Dünyası
+Toy Kingdom	Oyuncak Krallığı
+Origami Valley	Origami Vadisi
+Clockwork Desert	Mekanik Çöl
+Wireframe Void	Tel Kafes Boşluğu
+Inkwash Mountains	Mürekkep Dağları
+Stained Glass Cathedral World	Vitray Katedrali
+Data Rain	Veri Yağmuru
+Giant's Bedroom	Devin Yatak Odası
+Upside-Down Archipelago	Ters Takımadalar
+Möbius Roads	Möbius Yolları
+Chromatic Plains	Renk Ovaları
+Memory Fragments	Anı Parçaları
+Hourglass Sea	Kum Saati Denizi
+Cubic Planetoids	Küp Gezegenler
+Shadow Puppet Realm	Gölge Oyunu
+Neon Desert Highway	Neon Çöl Yolu
+Microscopic Garden	Mikroskobik Bahçe
+Soundscape World	Ses Dünyası
+Rainforest Cathedral	Yağmur Ormanı Katedrali
+Moonlit Graveyard of Ships	Ay Işığında Gemi Mezarlığı
+Sky Rail Network	Gök Rayları
+Snowglobe Villages	Kar Küresi Köyleri
+Kaleidoscope Halls	Kaleydoskop Salonları
+Erosion Badlands	Aşınmış Topraklar
+Paper City	Kâğıt Kent
+Dream Suburbia	Rüya Mahallesi
+Arcane Observatory Peaks	Gizemli Gözlemevi
+Lighthouse Coast	Deniz Feneri Kıyısı
+Overgrown Space Station	Sarmaşıklı Uzay İstasyonu
+Pixel Ocean	Piksel Okyanusu
+Glitch Frontier	Bozulan Sınır
+Candlelit Catacombs	Mumlu Yeraltı Mezarlığı
+Bloom Fields	Çiçek Tarlaları
+Ringworld Horizon	Halka Dünya Ufku
+Dyson Lattice	Dyson Kafesi
+Magnetic Cliffs	Manyetik Uçurumlar
+Obsidian Glass Sea	Obsidyen Denizi
+Monsoon Bamboo	Muson Bambuları
+Origami Highlands	Origami Yaylası
+Clockwork Bazaar	Mekanik Çarşı
+Basalt Cathedral	Bazalt Katedrali
+Bioluminescent Kelp	Işıldayan Yosunlar
+Lantern Harbor	Fener Limanı
+Amber Glacier	Kehribar Buzulu
+Wind-Organ Plateau	Rüzgâr Orgu Platosu
+Porcelain Terrace	Porselen Teras
+Mirror Archipelagos	Ayna Takımadaları
+Sunken Observatory	Batık Gözlemevi
+Velvet Moss Basin	Kadife Yosun Havzası
+Tidepool Citadel	Gelgit Kalesi
+Prism Salt Pan	Prizma Tuzlası
+Hanging Gardens	Asma Bahçeler
+Iron Foundry Sky	Demir Döküm Göğü
+Brass Violin Works	Pirinç Keman Atölyesi
+Copper Delta	Bakır Delta
+Quartz Savanna	Kuvars Savanı
+Silk Cloud City	İpek Bulut Kenti
+Porcelain Pagoda	Porselen Pagoda
+Chalk Cliffs	Tebeşir Kayalıkları
+Obsidian Megalith	Obsidyen Anıt
+Glass Greenhouse	Cam Sera
+Starlight Observatory	Yıldız Gözlemevi
+Cloud-Piercing Bridge	Bulutları Delen Köprü
+Terracotta Maze	Pişmiş Toprak Labirenti
+Sandstone Aqueduct	Kumtaşı Kemeri
+Pearl Lagoon	İnci Lagünü
+Rain-Slick Alley	Yağmurlu Sokak
+Neon Temple	Neon Tapınağı
+Floating Pagoda	Yüzen Pagoda
+Sandglass Basin	Kum Saati Havzası
+Jade Rice Terraces	Yeşim Pirinç Tarlaları
+Sunlit Colonnade	Güneşli Revak
+Storm-Petrel Cliffs	Fırtına Kuşu Kayalıkları
+Amber Resin Grove	Kehribar Korusu
+Ink-Brush Mountains	Mürekkep Dağları
+Brass Astrolabe	Pirinç Usturlap
+Magnetic Dunes	Manyetik Kumullar
+Velvet Night Park	Kadife Gece Parkı
+Paper-Fold City	Katlanmış Kâğıt Kent
+Echoing Amphitheater	Yankılı Amfitiyatro
+Coral Atoll Town	Mercan Adası Kasabası
+Mist-Harbor Quay	Sisli Liman Rıhtımı
+Salt-Crystal Bay	Tuz Kristali Koyu
+Silver Birch Endless	Sonsuz Huş Ormanı
+Stained-Glass Abbey	Vitraylı Manastır
+Lantern Cliffside	Fenerli Yamaç
+Porcelain Bridgeworks	Porselen Köprüler
+Cloud-Deck Market	Bulut Pazarı
+Red-Clay Citadel	Kızıl Kil Kalesi
+Midnight Tramway	Gece Yarısı Tramvayı
+Moonlit Canal	Ay Işığında Kanal
+Sun-Dial Plaza	Güneş Saati Meydanı
+Ivory Viaduct	Fildişi Viyadük
+Windmill Polders	Yel Değirmeni Ovaları
+Star-Map Library	Yıldız Haritası Arşivi
+Copper-Roof Quarter	Bakır Çatılı Mahalle
+Velvet-Sky Harbor	Kadife Gök Limanı
+Parallel Istanbul	Paralel İstanbul
+Parallel Alanya	Paralel Alanya
+Parallel Tokyo	Paralel Tokyo
+Parallel New York	Paralel New York
+Parallel Paris	Paralel Paris
+Parallel London	Paralel Londra
+Parallel Venice	Paralel Venedik
+Parallel Cairo	Paralel Kahire
+Parallel Kyoto	Paralel Kyoto
+Parallel Rio	Paralel Rio
+Parallel Prague	Paralel Prag
+Parallel Amsterdam	Paralel Amsterdam
+Parallel Hong Kong	Paralel Hong Kong
+Parallel Seoul	Paralel Seul
+Parallel Lisbon	Paralel Lizbon
+Parallel Marrakech	Paralel Marakeş
+Parallel Reykjavik	Paralel Reykjavik
+Parallel Cusco	Paralel Cusco
+Parallel Singapore	Paralel Singapur
+Parallel Sydney	Paralel Sidney
+Parallel Chicago	Paralel Chicago
+Parallel Florence	Paralel Floransa
+Parallel Edinburgh	Paralel Edinburgh
+Parallel Samarkand	Paralel Semerkant
+Cappadocia Chimneys	Kapadokya Peribacaları
+Pamukkale Travertines	Pamukkale Travertenleri
+Norwegian Fjords	Norveç Fiyortları
+Alpine Glaciers	Alp Buzulları
+Sahara Erg	Sahra Kumulları
+Amazon Basin	Amazon Havzası
+Grand Canyon Strata	Büyük Kanyon Katmanları
+Scottish Highlands	İskoç Yaylaları
+Iceland Basalt Coast	İzlanda Bazalt Kıyısı
+Patagonia Spires	Patagonya Zirveleri
+Mediterranean Olive	Akdeniz Zeytinlikleri
+Hokkaido Snow Cedar	Hokkaido Kar Sedirleri
+Dolomite Ridges	Dolomit Sırtları
+Lake District Tarn	Göller Bölgesi
+Atacama Salt Flats	Atacama Tuzlası
+Guilin Karst Peaks	Guilin Karst Tepeleri
+Wadi Rum Sandstone	Vadi Rum Kumtaşı
+Redwood Fog Coast	Sisli Sekoya Kıyısı
+Lavender Provence	Provence Lavantaları
+Tuscany Cypress	Toskana Servileri
+Kilimanjaro Savanna	Kilimanjaro Savanı
+Yukon Boreal River	Yukon Nehri
+Halong Limestone Bay	Halong Koyu
+Azores Caldera	Azor Kalderası
+Dewdrop Moss	Çiyli Yosun
+Clockwork Escapement	Saat Maşası
+Sand-Grain Dune	Kum Tanesi
+Snowflake Lattice	Kar Tanesi Örgüsü
+Linen Weave Forest	Keten Ormanı
+Circuit Trace City	Devre Kenti
+Paper-Fiber Canyon	Kâğıt Lifi Kanyonu
+Pollen Cloud	Polen Bulutu
+Golden Hour Suburb	Altın Saat
+Overcast Hillside	Kapalı Yamaç
+Neon Rain City	Neon Yağmuru
+Cyber Noon Smog	Sisli Öğle
+Post-Apocalyptic Dust	Kıyamet Tozu
+Steampunk Gaslight	Gaz Lambası
+Giant-Flora Pixel Day	Piksel Gündüzü
+Isekai Forest Dawn	Orman Şafağı
+Bioluminescent Night	Işıldayan Gece
+Infinite Skyscraper Void	Gökdelenler
+Underwater Caustics	Su Altı
+Space Station	Uzay İstasyonu
+Nebula Space	Bulutsu
+Desert Noon	Çölde Öğle
+Snowfield Blue Hour	Mavi Kar
+Cathedral Stained Shafts	Vitray Işığı
+Shopping Mall Fluorescent	Floresan
+Old Library Shafts	Eski Kütüphane
+Liminal Hotel Corridor	Otel Koridoru
+Cave With Sunhole	Güneşli Mağara
+Room Zero Late Afternoon	İkindi
+Parallel Room Moonlight	Ay Işığı
+Misty Morning Harbour	Sisli Liman
+Volcanic Caldera Glow	Volkan Kızılı
+Crystal Cave Twilight	Kristal Alacakaranlık
+Paper Lantern Courtyard	Fenerli Avlu
+Flooded Ruins Noon	Batık Harabeler
+Arctic Aurora Midnight	Kutup Işıkları
+Emerald Bamboo Canopy	Bambu
+Monochrome Ink Noon	Tek Renk
+Pastel Meadow Spring	Bahar Çayırı
+Stormy Basalt Coast	Fırtınalı Sahil
+Salt Flat Mirage	Tuz Serabı
+Autumn Orchard Cider	Elma Bahçesi
+Moonlit Clock Tower	Saat Kulesi
+Dry Neon Boulevard	Neon Bulvar
+Overcast Market Canopy	Kapalı Pazar
+Amber Attic Afternoon	Çatı Katı
+2D Margin Daylight	Sayfa Kenarı
+Realistic	Gerçekçi
+Pixel	Piksel
+Painterly	Resim
+Ink Wash	Mürekkep
+Neon Noir	Karanlık Neon
+Dream Pastel	Pastel Rüya
+Sketch Paper	Eskiz
+Watercolour	Suluboya
+Blueprint	Teknik Çizim
+Low Poly	Düşük Poligon
+Toon Cel	Çizgi Film
+Stained Glass	Vitray
+Voxel	Voksel
+PS1 Retro	Retro PS1
+Claymation	Kil Animasyonu
+Holographic	Holografik
+Thermal	Termal
+Negative	Negatif
+ASCII	ASCII
+Oil Impasto	Yağlıboya
+Sumi-e Ink	Sumi-e
+Risograph	Rizografi
+Synthwave	Synthwave
+Macro Real	Makro
+Quiet	Sessiz
+Amber	Kehribar
+Drowned	Batık
+Gilded	Yaldızlı
+Sleepless	Uykusuz
+Hollow	Oyuk
+Vermilion	Kızıl
+Folded	Katlı
+Silver	Gümüş
+Patient	Sabırlı
+Broken	Kırık
+Endless	Sonsuz
+Velvet	Kadife
+Painted	Boyalı
+Northern	Kuzey
+Last	Son
+Glass	Cam
+Humming	Uğultulu
+Borrowed	Ödünç
+Fading	Solgun
+Quarter	Mahalle
+Terminal	Terminal
+Heights	Tepeler
+Spire	Kule
+Deep	Derinlik
+Crossing	Geçit
+Works	Atölye
+Arcade	Pasaj
+Stacks	Yığınlar
+Station	İstasyon
+Gate	Kapı
+Landing	Sahanlık
+Music Room	Müzik Odası
+Attic	Tavan Arası
+Stairwell	Merdiven
+Library	Kütüphane
+Gallery	Galeri
+Study	Çalışma Odası
+Vestibule	Antre
+Belt	Kuşak
+Choir	Koro
+Tide	Gelgit
+Veil	Örtü
+Halo	Hale
+Current	Akıntı
+Field	Alan
+Cradle	Beşik
+Lantern	Fener
+Drift	Sürükleniş
+Reach	Ufuk
+Page	Sayfa
+Margin	Kenar
+Frame	Çerçeve
+Folio	Cilt
+Fable	Masal
+Garden	Bahçe
+Fountain	Çeşme
+Canopy	Gölgelik
+Terrace	Teras
+Grove	Koru
+Basin	Havza
+Glade	Açıklık
+Meadow	Çayır
+Mire	Bataklık
+Downs	Yamaçlar
+Orchard	Meyvelik
+Wilds	Yaban
+Fen	Sazlık
+Weald	Orman
+Shore	Kıyı
+Hours	Saatler
+Weather	Hava
+Dust	Toz
+Afterthoughts	Son Düşünceler
+Wings	Kanatlar
+Echoes	Yankılar
+Rain	Yağmur
+Voices	Sesler
+Doors	Kapılar
+Distance	Mesafe
+Afternoons	İkindiler
+Birds	Kuşlar

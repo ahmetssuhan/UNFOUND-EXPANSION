@@ -1,0 +1,4 @@
+NIGHTLY QA PASS in 1.29s
+families_checked=216 bad_families=0
+pe_24cities_tris=844812 pe_24cities_objs=90
+atlas_nodes=200 events_catalog=73 active_norm=Some(59) active_calm=Some(59)

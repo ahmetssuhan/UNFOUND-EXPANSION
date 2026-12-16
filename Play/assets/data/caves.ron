@@ -1,0 +1,21 @@
+(
+    version: 1,
+    caves: [
+        (id: 0,  name: "limestone",        wall_rgb: 0x9b9485, floor_rgb: 0x7b7466, accent_rgb: 0xd9cdb8, crystal: false, glow: false, flooded: false, upside_down: false, worm_radius: 2.6),
+        (id: 1,  name: "basalt_lava_tube", wall_rgb: 0x35373d, floor_rgb: 0x26282e, accent_rgb: 0xe6652c, crystal: false, glow: true,  flooded: false, upside_down: false, worm_radius: 2.9),
+        (id: 2,  name: "ice_cavern",       wall_rgb: 0x8cc8e6, floor_rgb: 0xb7e4f7, accent_rgb: 0xe8fbff, crystal: true,  glow: false, flooded: false, upside_down: false, worm_radius: 2.7),
+        (id: 3,  name: "crystal_geode",    wall_rgb: 0x453a54, floor_rgb: 0x5c4f6e, accent_rgb: 0x9b66f5, crystal: true,  glow: true,  flooded: false, upside_down: false, worm_radius: 2.8),
+        (id: 4,  name: "flooded_cenote",   wall_rgb: 0x7e877b, floor_rgb: 0x3e6268, accent_rgb: 0x4ec4bd, crystal: false, glow: false, flooded: true,  upside_down: false, worm_radius: 3.1),
+        (id: 5,  name: "glowing_fungus",   wall_rgb: 0x3f4742, floor_rgb: 0x4c3f36, accent_rgb: 0x4be3a8, crystal: false, glow: true,  flooded: false, upside_down: false, worm_radius: 2.6),
+        (id: 6,  name: "salt_cavern",      wall_rgb: 0xe8dfd1, floor_rgb: 0xd9cbb8, accent_rgb: 0xffffff, crystal: true,  glow: false, flooded: false, upside_down: false, worm_radius: 3.0),
+        (id: 7,  name: "collapsed_mine",   wall_rgb: 0x5c4d42, floor_rgb: 0x473c35, accent_rgb: 0xf2b544, crystal: false, glow: true,  flooded: false, upside_down: false, worm_radius: 2.4),
+        (id: 8,  name: "buried_ruins",     wall_rgb: 0xb7ab99, floor_rgb: 0x8c8170, accent_rgb: 0xd1a752, crystal: false, glow: false, flooded: false, upside_down: false, worm_radius: 2.8),
+        (id: 9,  name: "subway_catacomb",  wall_rgb: 0x8e908d, floor_rgb: 0x57595c, accent_rgb: 0x4ce0ff, crystal: false, glow: true,  flooded: false, upside_down: false, worm_radius: 3.2),
+        (id: 10, name: "root_hollow",      wall_rgb: 0x543c2c, floor_rgb: 0x3b4d34, accent_rgb: 0x99d959, crystal: false, glow: true,  flooded: false, upside_down: false, worm_radius: 2.7),
+        (id: 11, name: "chalk_catacomb",   wall_rgb: 0xe0d8c8, floor_rgb: 0xc2b8a5, accent_rgb: 0xb88f64, crystal: false, glow: false, flooded: false, upside_down: false, worm_radius: 2.5),
+        (id: 12, name: "amber_fossil",     wall_rgb: 0x8f5624, floor_rgb: 0x6b3e17, accent_rgb: 0xffb84d, crystal: true,  glow: true,  flooded: false, upside_down: false, worm_radius: 2.6),
+        (id: 13, name: "obsidian_glass",   wall_rgb: 0x1e2029, floor_rgb: 0x161821, accent_rgb: 0x67b3ff, crystal: true,  glow: false, flooded: false, upside_down: false, worm_radius: 2.8),
+        (id: 14, name: "bismuth_stepped",  wall_rgb: 0x484d69, floor_rgb: 0x3a3e54, accent_rgb: 0xf08c5c, crystal: true,  glow: true,  flooded: false, upside_down: false, worm_radius: 2.7),
+        (id: 15, name: "inverted_karst",   wall_rgb: 0x706c64, floor_rgb: 0x545049, accent_rgb: 0xc7d9e8, crystal: false, glow: false, flooded: false, upside_down: true,  worm_radius: 2.8),
+    ],
+)

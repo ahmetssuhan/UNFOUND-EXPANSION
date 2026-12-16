@@ -1,0 +1,11 @@
+UNFOUND UPGRADE PACK 3 — PERF SOAK (tier=low, 1920x1080)
+F-005 (low): mean=9.08ms p50=7.92ms p95=15.35ms p99=19.85ms fps=110.1 tris=505016 draws=81
+F-129 (low): mean=8.14ms p50=7.61ms p95=10.10ms p99=11.95ms fps=122.9 tris=334434 draws=81
+F-217 (low): mean=2.95ms p50=2.82ms p95=4.38ms p99=4.78ms fps=338.5 tris=3174 draws=10
+F-229 (low): mean=3.14ms p50=2.96ms p95=4.21ms p99=5.41ms fps=318.0 tris=36436 draws=47
+F-237 (low): mean=2.77ms p50=2.60ms p95=3.72ms p99=4.53ms fps=361.4 tris=50988 draws=50
+F-240 (low): mean=2.88ms p50=2.74ms p95=3.87ms p99=4.95ms fps=347.7 tris=21650 draws=70
+F-243 (low): mean=2.87ms p50=2.71ms p95=4.68ms p99=5.25ms fps=347.9 tris=56922 draws=47
+F-244 (low): mean=5.24ms p50=5.08ms p95=6.69ms p99=7.03ms fps=190.8 tris=25572 draws=74
+F-245 (low): mean=4.97ms p50=4.84ms p95=6.08ms p99=6.66ms fps=201.1 tris=23554 draws=71
+F-248 (low): mean=3.72ms p50=3.26ms p95=5.28ms p99=8.75ms fps=268.7 tris=75848 draws=47

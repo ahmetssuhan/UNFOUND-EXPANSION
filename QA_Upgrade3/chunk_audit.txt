@@ -1,0 +1,12 @@
+UNFOUND UPGRADE PACK 3 — CHUNK AUDIT (Z3, Z5)
+F-001 tiles=9 center_tris=44802 center_solids=13
+F-005 tiles=9 center_tris=44430 center_solids=51
+F-129 tiles=9 center_tris=25164 center_solids=51
+F-217 tiles=9 center_tris=432 center_solids=12
+F-229 tiles=9 center_tris=2588 center_solids=5
+F-237 tiles=9 center_tris=3258 center_solids=4
+F-240 tiles=19 center_tris=5160 center_solids=3
+F-243 tiles=9 center_tris=3872 center_solids=18
+F-245 tiles=9 center_tris=604 center_solids=2
+F-248 tiles=9 center_tris=7946 center_solids=8
+CHUNK AUDIT PASS in 0.84s | total_tiles=100 non_baked=0 determinism_mismatches=0

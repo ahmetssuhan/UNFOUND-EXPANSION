@@ -1,0 +1,46 @@
+# UNFOUND Phase 1 Voice Auditions (Gemini 3.8 Flash TTS)
+Model: gemini-3.8-flash-tts
+BoyCustom Voice ID: voice_bh05lfay6tuh
+BoyCustom Prompt: A young man in his early 20s with a soft, gentle, slightly breathy and slightly hoarse youthful voice and a natural American English accent. Speaks quietly and reflectively for an atmospheric indie game monologue, calm and understated.
+
+## VL-001_BoyCustom.wav
+- Line ID: VL-001 (Title screen / first moment after the departure, alone in a huge world)
+- Voice: BoyCustom (voice_bh05lfay6tuh)
+- Style: slow, quiet, speaking to himself at night, calm with deep sadness underneath, trailing almost into a whisper on the last words, understated and natural
+- Spoken Text: The ones I managed to love... <short pause> and the ones I never could... none of them will ever find me.
+- Metrics: 9.61s, 24000Hz, 1ch, 16-bit, RMS=-26.0 dBFS, Peak=-7.3 dBFS
+
+## VL-001_Enceladus.wav
+- Line ID: VL-001 (Title screen / first moment after the departure, alone in a huge world)
+- Voice: Enceladus (prebuilt male, breathy/intimate)
+- Style: slow, quiet, speaking to himself at night, calm with deep sadness underneath, trailing almost into a whisper on the last words, understated and natural
+- Spoken Text: The ones I managed to love... <short pause> and the ones I never could... none of them will ever find me.
+- Metrics: 9.29s, 24000Hz, 1ch, 16-bit, RMS=-25.7 dBFS, Peak=-3.0 dBFS
+
+## VL-001_Puck.wav
+- Line ID: VL-001 (Title screen / first moment after the departure, alone in a huge world)
+- Voice: Puck (prebuilt male, youthful/natural)
+- Style: slow, quiet, speaking to himself at night, calm with deep sadness underneath, trailing almost into a whisper on the last words, understated and natural
+- Spoken Text: The ones I managed to love... <short pause> and the ones I never could... none of them will ever find me.
+- Metrics: 8.33s, 24000Hz, 1ch, 16-bit, RMS=-23.7 dBFS, Peak=-4.0 dBFS
+
+## VL-002_Sulafat.wav
+- Line ID: VL-002 (Room Zero, the mother calls from the kitchen)
+- Voice: Sulafat (prebuilt female, warm)
+- Style: warm, loving, calling from another room down the hallway, slightly raised voice so it carries, cheerful and ordinary, smiling slightly
+- Spoken Text: Son, dinner's ready! Don't let it get cold!
+- Metrics: 3.64s, 24000Hz, 1ch, 16-bit, RMS=-15.5 dBFS, Peak=-1.8 dBFS
+
+## VL-002_Vindemiatrix.wav
+- Line ID: VL-002 (Room Zero, the mother calls from the kitchen)
+- Voice: Vindemiatrix (prebuilt female, gentle)
+- Style: warm, loving, calling from another room down the hallway, slightly raised voice so it carries, cheerful and ordinary, smiling slightly
+- Spoken Text: Son, dinner's ready! Don't let it get cold!
+- Metrics: 3.79s, 24000Hz, 1ch, 16-bit, RMS=-13.9 dBFS, Peak=-1.3 dBFS
+
+## VL-002_Achernar.wav
+- Line ID: VL-002 (Room Zero, the mother calls from the kitchen)
+- Voice: Achernar (prebuilt female, soft)
+- Style: warm, loving, calling from another room down the hallway, slightly raised voice so it carries, cheerful and ordinary, smiling slightly
+- Spoken Text: Son, dinner's ready! Don't let it get cold!
+- Metrics: 3.60s, 24000Hz, 1ch, 16-bit, RMS=-16.1 dBFS, Peak=-1.7 dBFS

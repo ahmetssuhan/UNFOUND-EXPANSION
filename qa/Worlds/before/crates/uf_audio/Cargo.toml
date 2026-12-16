@@ -1,0 +1,12 @@
+[package]
+name = "uf_audio"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+uf_core.workspace = true
+cpal.workspace = true
+crossbeam-channel.workspace = true
+ron.workspace = true
+serde.workspace = true

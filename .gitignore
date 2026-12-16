@@ -1,7 +1,0 @@
-target/
-*.pdb
-*.log
-.local/
-build/
-tests/results/
-*.tmp

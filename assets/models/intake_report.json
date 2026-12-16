@@ -1,0 +1,95 @@
+{
+  "verified_count": 10,
+  "items": [
+    {
+      "asset_id": "STK_BENCH_01",
+      "kind": "bench",
+      "licence": "CC0 1.0",
+      "height_m": 0.84,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "1aeba1d858e0f16b93762d456018460267e8a4f784278799b9189c586bad4317"
+    },
+    {
+      "asset_id": "STK_LAMP_01",
+      "kind": "lamp_post",
+      "licence": "CC0 1.0",
+      "height_m": 4.2,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "bd234ff296c93554725c97f396a1bde1747243ee16f554d3f0b517c634216ba7"
+    },
+    {
+      "asset_id": "STK_CHAIR_01",
+      "kind": "chair_seat",
+      "licence": "CC0 1.0",
+      "height_m": 0.46,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "3a0a9512f5790801344b8c761e71d500106dfd9e9bf0a766d858fb32b2a70386"
+    },
+    {
+      "asset_id": "STK_CRATE_01",
+      "kind": "crate",
+      "licence": "CC0 1.0",
+      "height_m": 0.8,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "0b669c4d95f4eef548f2f31714dfc633d23d0d0cee557bf93a02298370f43515"
+    },
+    {
+      "asset_id": "STK_BARREL_01",
+      "kind": "barrel",
+      "licence": "CC0 1.0",
+      "height_m": 0.92,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "e5b6a6c32d8db27dabe2bde06674ca4b6716b93ba2d7a59a395148ec21621742"
+    },
+    {
+      "asset_id": "STK_PLANTER_01",
+      "kind": "planter",
+      "licence": "CC0 1.0",
+      "height_m": 0.72,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "13322543e34fdec6d0236ce9913078720b4a0bb14e2be9b571f5fd225967567d"
+    },
+    {
+      "asset_id": "STK_BOLLARD_01",
+      "kind": "bollard",
+      "licence": "CC0 1.0",
+      "height_m": 0.9,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "cb9c7d303aff656f3e0a600be7944bcd7bdbe1e791386b04e341a733208df18e"
+    },
+    {
+      "asset_id": "STK_MAILBOX_01",
+      "kind": "mailbox",
+      "licence": "CC0 1.0",
+      "height_m": 1.22,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "81459e7fc6c6a29f2233ab59333934788a3dd16fe6ffda929a1098f4fba08c3a"
+    },
+    {
+      "asset_id": "STK_KIOSK_01",
+      "kind": "kiosk",
+      "licence": "CC0 1.0",
+      "height_m": 2.65,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "f9280186486a9e23f79948d31387ae03cd9c655fbafee0802f31063e48e2ceaa"
+    },
+    {
+      "asset_id": "STK_TABLE_01",
+      "kind": "table",
+      "licence": "CC0 1.0",
+      "height_m": 0.75,
+      "has_collider": true,
+      "has_lods": true,
+      "sha256": "ac3cd603da3cfa1b7c46c8b3c404beeeb1d406f11aeca218e12f6c36aa4cab80"
+    }
+  ]
+}

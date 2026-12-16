@@ -1,0 +1,10 @@
+{
+  "boy_custom_voice": {
+    "id": "voice_bh05lfay6tuh",
+    "display_name": "UNFOUND Protagonist Soft",
+    "gender": "male",
+    "language_code": "en-US",
+    "prompt": "A young man in his early 20s with a soft, gentle, slightly breathy and slightly hoarse youthful voice and a natural American English accent. Speaks quietly and reflectively for an atmospheric indie game monologue, calm and understated.",
+    "model": "gemini-3.8-flash-tts"
+  }
+}

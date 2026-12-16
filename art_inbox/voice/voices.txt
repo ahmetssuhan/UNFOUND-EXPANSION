@@ -1,0 +1,94 @@
+# UNFOUND Voice Lines — Google AI Studio / Gemini 3.8 TTS
+Run model: gemini-3.8-flash-lite-tts
+Boy voice: BoyCustom (voice_bh05lfay6tuh)
+Mother voice: Sulafat (Sulafat)
+
+VL-001.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=existing | dur=9.61s | rms=-26.0dBFS | peak=-7.3dBFS
+  context: Title screen / first moment after the departure, alone in a huge world
+  tr: Sevebildiklerim ve sevemediklerim, beni asla bulamayacaklar.
+  style: slow, quiet, speaking to himself at night, calm with deep sadness underneath, trailing almost into a whisper on the last words, understated and natural
+  text: The ones I managed to love... <short pause> and the ones I never could... none of them will ever find me.
+
+VL-002.wav | speaker=mother | voice=Sulafat | model=existing | dur=3.84s | rms=-17.8dBFS | peak=-1.9dBFS
+  context: Room Zero, the mother calls from the kitchen
+  tr: Oğlum yemek hazır! Soğutma.
+  style: warm, gentle, innocent and loving, calling from another room down the hallway, slightly raised voice so it carries, sweet, pure, cheerful and ordinary, with a tender smile
+  text: Son, dinner's ready! Don't let it get cold!
+
+VL-003.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=3.73s | rms=-26.4dBFS | peak=-9.2dBFS
+  context: Looking at the portrait of the girl he loved
+  tr: Oysa ne mutlu bir son karşılaşmaydı.
+  style: very soft, nostalgic sad smile, remembering something beautiful that can never come back
+  text: And yet... <breath> what a happy last meeting it was.
+
+VL-004.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=existing | dur=5.97s | rms=-23.4dBFS | peak=-5.8dBFS
+  context: Arriving at a sports park (bars, outdoor gym)
+  tr: Tanıştığımız gün bu dünyalar kadar eşsizdi.
+  style: quiet, nostalgic warmth, almost smiling, recognising a place that reminds him of someone, slow and gentle
+  text: The day we met... was as one of a kind as all these worlds.
+
+VL-005.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=existing | dur=14.46s | rms=-26.7dBFS | peak=-1.6dBFS
+  context: The first world that feels peaceful (calm weather, no threat, after many worlds)
+  tr: Burada... Burada kaybolmuş gibi değil, sanki ait olduğum yerdeymiş gibi hissediyorum. Üzgünüm anne, yemeğim soğuyacak!
+  style: slow, surprised and peaceful, almost relieved || lighter, small guilty chuckle with a crack of sadness at the end
+  text: Here... <long pause> Here I don't feel lost. It feels like I'm exactly where I belong. <short pause> Sorry, Mom... <chuckle> my dinner's going to get cold.
+
+VL-006.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=4.92s | rms=-22.7dBFS | peak=-5.7dBFS
+  context: His phone battery dies (Version B — no 'home' rule)
+  tr: Hay aksi! Şarj aletimi evde unuttum.
+  style: sudden comic frustration, annoyed at a small problem, tired little laugh at the end
+  text: <sigh> Oh, come on! I left my charger in my room. <chuckle>
+
+VL-006_alt_home.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=6.68s | rms=-22.7dBFS | peak=-1.5dBFS
+  context: His phone battery dies (Version A — literal)
+  tr: Hay aksi! Şarj aletimi evde unuttum.
+  style: sudden comic frustration, annoyed at a small problem, tired little laugh at the end
+  text: <sigh> Oh, come on! I left my charger at home. <chuckle>
+
+VL-007.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=6.76s | rms=-23.7dBFS | peak=-2.8dBFS
+  context: Hearing the clock tick 16:44 in another world
+  tr: Saat yine 16:44. Zaman benimle mi dalga geçiyor?
+  style: tired and half amused, quiet, dry little laugh
+  text: It's 16:44 again... <chuckle> Is time making fun of me?
+
+VL-008.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=5.79s | rms=-24.8dBFS | peak=-7.7dBFS
+  context: Seeing a toy robot like his
+  tr: Benim robotum da tam böyle bakardı. Sanki her şeyi biliyormuş gibi.
+  style: soft, fond, small smile, slightly childlike
+  text: My robot used to look at me just like that... like it knew everything.
+
+VL-011.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=6.68s | rms=-26.6dBFS | peak=-4.0dBFS
+  context: Opening a wardrobe in another world
+  tr: Her dolap bir kapı artık. Kıyafetlerim nerede kaldı peki?
+  style: light, tired humour, short laugh at the end
+  text: Every wardrobe is a door now... So where did my clothes go? <chuckle>
+
+VL-012.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=3.65s | rms=-25.4dBFS | peak=-6.5dBFS
+  context: Hearing a bird like the one outside his window
+  tr: Penceremin önündeki kuş... sen de mi kayboldun?
+  style: gentle, talking softly to the bird, warm and a little sad
+  text: The bird from my window... did you get lost too?
+
+VL-013.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=5.51s | rms=-21.9dBFS | peak=-2.9dBFS
+  context: Smelling food in a city
+  tr: Bir yerlerde biri yemek yapıyor. Midem bunu hatırlıyor.
+  style: slow, nostalgic, small sad smile
+  text: Somewhere, someone is cooking... My stomach remembers this.
+
+VL-014.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=5.09s | rms=-26.7dBFS | peak=-9.0dBFS
+  context: Remembering the departure
+  tr: Sadece bir adım attım. Bir adım bu kadar uzağa götürmemeliydi.
+  style: quiet and serious, regret in the voice
+  text: I only took one step... <short pause> One step shouldn't take you this far.
+
+VL-015.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=7.67s | rms=-26.6dBFS | peak=-6.5dBFS
+  context: A second portrait of her in another world
+  tr: Her evrende bir resmin var. Ama hiçbirinde sen yoksun.
+  style: very soft, aching, slow, last words barely audible
+  text: There's a picture of you in every universe... but you're not in any of them.
+
+VL-019.wav | speaker=boy | voice=voice_bh05lfay6tuh | model=gemini-3.8-flash-lite-tts | dur=5.03s | rms=-27.1dBFS | peak=-8.2dBFS
+  context: Hearing a song in a café
+  tr: Bu şarkıyı sen sevmiştin. Ben de sırf o yüzden sevmiştim.
+  style: soft, nostalgic, slightly embarrassed, warm
+  text: You loved this song... and I loved it only because of you.

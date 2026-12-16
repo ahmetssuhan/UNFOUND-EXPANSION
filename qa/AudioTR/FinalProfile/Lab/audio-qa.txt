@@ -1,0 +1,28 @@
+AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+Piano RMS 0.02714
+VL-001 take 0  9.61s  RMS 0.11977
+VL-001 take 1  9.29s  RMS 0.11024
+VL-001 take 2  8.33s  RMS 0.11508
+VL-002 take 0  3.84s  RMS 0.13912
+VL-002 take 1  3.60s  RMS 0.14271
+VL-002 take 2  3.79s  RMS 0.14033
+VL-003 take 0  3.73s  RMS 0.12842
+VL-004 take 0  5.97s  RMS 0.12649
+VL-005 take 0  14.46s  RMS 0.11280
+VL-006 take 0  4.92s  RMS 0.12534
+VL-006_alt_home take 1  6.68s  RMS 0.11484
+VL-007 take 0  6.76s  RMS 0.11398
+VL-008 take 0  5.79s  RMS 0.12582
+VL-011 take 0  6.68s  RMS 0.11458
+VL-012 take 0  3.65s  RMS 0.12103
+VL-013 take 0  5.51s  RMS 0.12070
+VL-014 take 0  5.09s  RMS 0.11723
+VL-015 take 0  7.67s  RMS 0.11610
+VL-019 take 0  5.03s  RMS 0.12087
+door_open   RMS 0.04588
+door_close   RMS 0.02800
+door_creak_open   RMS 0.07756
+drawer_open   RMS 0.05969
+clock   RMS 0.01879
+step_wood   RMS 0.04378
+Wind   RMS 0.08769

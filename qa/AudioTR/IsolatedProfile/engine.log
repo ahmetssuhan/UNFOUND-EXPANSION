@@ -1,0 +1,6 @@
+1797264302  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797264303  Audio ready = true, controller service ready = true
+1797264303  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797264304  Native loop OK, 180 frames, 35860 triangles, present=true, family=7
+1797264304  Native resources released.
+1797264304  Window loop returned.

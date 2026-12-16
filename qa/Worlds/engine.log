@@ -1,0 +1,13 @@
+1797265704  Validation Error
+
+Caused by:
+  In Device::create_shader_module, label = 'world'
+    
+Shader 'world' parsing error: expected global item (`struct`, `const`, `var`, `alias`, `fn`, `diagnostic`, `enable`, `requires`, `;`) or the end of the file, found "if"
+    ┌─ wgsl:672:5
+    │
+672 │     if v.ov_style==1 && grp==7u{
+    │     ^^ expected global item (`struct`, `const`, `var`, `alias`, `fn`, `diagnostic`, `enable`, `requires`, `;`) or the end of the file
+
+
+

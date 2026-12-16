@@ -1,0 +1,99 @@
+1797220116  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797220122  Audio ready = true, controller service ready = true
+1797220123  Native loop OK, 60 frames, 34346 triangles, present=true, family=0
+1797220123  Native resources released.
+1797220123  Window loop returned.
+1797220355  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797220360  Audio ready = true, controller service ready = true
+1797220360  Native loop OK, 60 frames, 34346 triangles, present=true, family=0
+1797220360  Native resources released.
+1797220360  Window loop returned.
+1797223042  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797223045  Native loop OK, 60 frames, 34358 triangles, present=false, family=0
+1797223047  Native resources released.
+1797223047  Window loop returned.
+1797256575  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797256579  Native loop OK, 60 frames, 36028 triangles, present=false, family=0
+1797256579  Native resources released.
+1797256579  Window loop returned.
+1797264342  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797264343  Audio ready = true, controller service ready = true
+1797264343  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797265011  Native resources released.
+1797265011  Window loop returned.
+1797265242  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797265243  Audio ready = true, controller service ready = true
+1797265244  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797265322  Native resources released.
+1797265322  Window loop returned.
+1797267034  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797267035  Audio ready = true, controller service ready = true
+1797267035  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797267044  Native resources released.
+1797267044  Window loop returned.
+1797268895  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797268897  Audio ready = true, controller service ready = true
+1797268897  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797268898  Native loop OK, 120 frames, 47712 triangles, present=true, family=7
+1797268899  Native resources released.
+1797268899  Window loop returned.
+1797268999  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797269001  Audio ready = true, controller service ready = true
+1797269001  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797269002  Native loop OK, 60 frames, 48520 triangles, present=true, family=0
+1797269003  Native resources released.
+1797269003  Window loop returned.
+1797269307  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797269309  Audio ready = true, controller service ready = true
+1797269309  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797270152  Native resources released.
+1797270152  Window loop returned.
+1797283344  UNFOUND UPGRADE PACK 3 — PROGRAMMATIC QA SUITE (Z30)
+[1] families_arrival_route: checked=248 bad=0
+[2] biomes_4_to_12_and_shares: ok=true
+[3] room_distinctness=1.0000 (>=0.95) building_distinctness=1.0000 (>=0.90)
+[4] commerce_240: ean_bad=0 nutrition_bad=0 meat_alcohol_bad=21
+[5] items_catalog=124 (>=120) item_dna_distinctness=1.0000
+[6] liminal_F217_228: out_of_band_or_flicker=0
+[7] memory_windows_Z23: face_leaks=0 word_leaks=0 x46_excluded=true
+[8] audio_Z28: bedroom_rt60=0.537s pool_rt60=6.000s doppler=1.036 air_lpf=4265Hz ok=true
+[9] stock_objects_Z29: archetypes=10 bad=0
+[10] anomalies_Z25: leaves=760 log10_bound=86.24 (>=80) mem_win_leaks=0
+OVERALL RESULT: FAIL (commerce violations ean=0 nutr=0 diet=21)
+
+1797283649  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797283653  Audio ready = true, controller service ready = true
+1797283653  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797283654  Native loop OK, 120 frames, 46512 triangles, present=true, family=7
+1797283656  Native resources released.
+1797283656  Window loop returned.
+1797284706  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797284710  Audio ready = true, controller service ready = true
+1797284710  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797285266  Native resources released.
+1797285266  Window loop returned.
+1797399186  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797399191  Audio ready = true, controller service ready = true
+1797399191  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797399425  Native resources released.
+1797399425  Window loop returned.
+1797399427  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797399431  Audio ready = true, controller service ready = true
+1797399431  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797399449  Native resources released.
+1797399449  Window loop returned.
+1797399452  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797399455  Audio ready = true, controller service ready = true
+1797399455  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797399563  Native resources released.
+1797399563  Window loop returned.
+1797399582  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797399585  Audio ready = true, controller service ready = true
+1797399585  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797399617  Native resources released.
+1797399617  Window loop returned.
+1797399621  Adapter NVIDIA GeForce RTX 2070 with Max-Q Design / Vulkan  1280x720
+1797399624  Audio ready = true, controller service ready = true
+1797399624  Sound bank AudioStatus { loaded_vo: 19, loaded_music: 2, loaded_sfx: 48, using_placeholder_vo: false }
+1797400433  Native resources released.
+1797400433  Window loop returned.

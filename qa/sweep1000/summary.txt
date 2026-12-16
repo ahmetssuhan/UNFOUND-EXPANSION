@@ -1,0 +1,1 @@
+1000 IDs, 64 families, 0 flagged, 0 unreachable, minimum adjacent distance 0.5902

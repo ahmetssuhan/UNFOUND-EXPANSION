@@ -1,0 +1,21 @@
+// Z7.4 Physical Material Table for 120 Hz XPBD Rigid Bodies & Physics Audio (MX-115, MX-135)
+[
+    (id: "wood",      mat_ids: [1, 7, 51, 52], density: 620.0,  mu_s: 0.62, mu_d: 0.48, restitution: 0.25, rolling_res: 0.015, break_impulse: 80.0,  audio_class: "wood"),
+    (id: "stone",     mat_ids: [8, 36, 39, 43],density: 2550.0, mu_s: 0.72, mu_d: 0.58, restitution: 0.16, rolling_res: 0.012, break_impulse: 240.0, audio_class: "stone"),
+    (id: "brick",     mat_ids: [12, 33, 34],   density: 1920.0, mu_s: 0.75, mu_d: 0.60, restitution: 0.14, rolling_res: 0.018, break_impulse: 140.0, audio_class: "brick"),
+    (id: "concrete",  mat_ids: [9, 47],        density: 2350.0, mu_s: 0.78, mu_d: 0.62, restitution: 0.12, rolling_res: 0.014, break_impulse: 260.0, audio_class: "stone"),
+    (id: "brass",     mat_ids: [4],            density: 8500.0, mu_s: 0.45, mu_d: 0.35, restitution: 0.42, rolling_res: 0.008, break_impulse: 900.0, audio_class: "metal"),
+    (id: "cast_iron", mat_ids: [71, 72],       density: 7200.0, mu_s: 0.50, mu_d: 0.38, restitution: 0.30, rolling_res: 0.009, break_impulse: 700.0, audio_class: "metal"),
+    (id: "steel",     mat_ids: [70, 73],       density: 7850.0, mu_s: 0.42, mu_d: 0.32, restitution: 0.48, rolling_res: 0.007, break_impulse: 1200.0,audio_class: "metal"),
+    (id: "glass",     mat_ids: [10, 11, 22],   density: 2500.0, mu_s: 0.40, mu_d: 0.25, restitution: 0.35, rolling_res: 0.006, break_impulse: 18.0,  audio_class: "glass"),
+    (id: "ceramic",   mat_ids: [26, 95],       density: 2250.0, mu_s: 0.52, mu_d: 0.38, restitution: 0.22, rolling_res: 0.008, break_impulse: 22.0,  audio_class: "ceramic"),
+    (id: "porcelain", mat_ids: [96],           density: 2380.0, mu_s: 0.46, mu_d: 0.34, restitution: 0.20, rolling_res: 0.007, break_impulse: 16.0,  audio_class: "ceramic"),
+    (id: "paper",     mat_ids: [24],           density: 180.0,  mu_s: 0.58, mu_d: 0.44, restitution: 0.05, rolling_res: 0.045, break_impulse: 8.0,   audio_class: "paper"),
+    (id: "cloth",     mat_ids: [3, 13, 28],    density: 320.0,  mu_s: 0.78, mu_d: 0.65, restitution: 0.04, rolling_res: 0.060, break_impulse: 999.0, audio_class: "cloth"),
+    (id: "rubber",    mat_ids: [17, 214],      density: 1120.0, mu_s: 0.92, mu_d: 0.78, restitution: 0.74, rolling_res: 0.020, break_impulse: 999.0, audio_class: "rubber"),
+    (id: "grass",     mat_ids: [5, 6, 32],     density: 420.0,  mu_s: 0.80, mu_d: 0.68, restitution: 0.08, rolling_res: 0.055, break_impulse: 999.0, audio_class: "grass"),
+    (id: "gravel",    mat_ids: [2],            density: 1680.0, mu_s: 0.85, mu_d: 0.72, restitution: 0.10, rolling_res: 0.048, break_impulse: 999.0, audio_class: "gravel"),
+    (id: "water",     mat_ids: [14],           density: 1000.0, mu_s: 0.04, mu_d: 0.02, restitution: 0.00, rolling_res: 0.080, break_impulse: 999.0, audio_class: "water"),
+    (id: "snow",      mat_ids: [20, 31],       density: 360.0,  mu_s: 0.45, mu_d: 0.30, restitution: 0.04, rolling_res: 0.070, break_impulse: 999.0, audio_class: "snow"),
+    (id: "ice",       mat_ids: [19],           density: 917.0,  mu_s: 0.10, mu_d: 0.05, restitution: 0.28, rolling_res: 0.004, break_impulse: 95.0,  audio_class: "ice"),
+]
