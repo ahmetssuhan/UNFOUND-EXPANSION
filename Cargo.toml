@@ -1,0 +1,62 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+default-members = ["crates/unfound"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[workspace.dependencies]
+glam = { version = "=0.29.3", features=["bytemuck"] }
+bytemuck = { version = "=1.25.2", features=["derive"] }
+wgpu = { version = "=30.0.2", default-features = false, features = ["std","wgsl","vulkan","dx12"] }
+winit = "=0.30.13"
+pollster = "0.4"
+crossbeam-channel = "=0.5.17"
+cpal = "=0.18.2"
+fontdue = "0.9"
+ron = "0.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+lz4_flex = "0.12"
+image = {version = "=0.25.10",default-features=false,features=["png"]}
+gilrs = "0.11"
+uf_core = { path = "crates/uf_core" }
+uf_jobs = { path = "crates/uf_jobs" }
+gen_core = { path = "crates/gen_core" }
+gen_terrain = { path = "crates/gen_terrain" }
+gen_interior = { path = "crates/gen_interior" }
+gen_city = { path = "crates/gen_city" }
+gen_flora = { path = "crates/gen_flora" }
+gen_fauna = { path = "crates/gen_fauna" }
+gen_space = { path = "crates/gen_space" }
+gen_flat2d = { path = "crates/gen_flat2d" }
+gen_anomaly = { path = "crates/gen_anomaly" }
+uf_world = { path = "crates/uf_world" }
+uf_physics = { path = "crates/uf_physics" }
+uf_audio = { path = "crates/uf_audio" }
+uf_render = { path = "crates/uf_render" }
+uf_ui = { path = "crates/uf_ui" }
+uf_save = { path = "crates/uf_save" }
+uf_game = { path = "crates/uf_game" }
+
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+[profile.dev.package."*"]
+opt-level = 3
+debug = false
+[profile.dev.package.gen_core]
+opt-level = 3
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 16
+debug = false
+panic = "abort"
+
+[profile.debugging]
+inherits = "dev"
+debug = true

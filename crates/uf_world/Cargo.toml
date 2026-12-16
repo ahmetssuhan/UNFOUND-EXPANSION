@@ -1,0 +1,19 @@
+[package]
+name = "uf_world"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+uf_core.workspace = true
+uf_jobs.workspace = true
+gen_core.workspace = true
+gen_terrain.workspace = true
+gen_flora.workspace = true
+gen_interior.workspace = true
+gen_city.workspace = true
+gen_space.workspace = true
+gen_flat2d.workspace = true
+gen_anomaly.workspace = true
+glam.workspace = true
+bytemuck.workspace = true

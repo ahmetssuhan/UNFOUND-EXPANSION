@@ -1,0 +1,28 @@
+[package]
+name = "unfound"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[features]
+devtools = []
+
+[dependencies]
+uf_core.workspace = true
+gen_core.workspace = true
+uf_world.workspace = true
+uf_game.workspace = true
+uf_render.workspace = true
+uf_save.workspace = true
+uf_ui.workspace = true
+uf_audio.workspace = true
+winit.workspace = true
+glam.workspace = true
+serde_json.workspace = true
+image.workspace = true
+gilrs.workspace = true
+
+[dev-dependencies]
+gen_interior.workspace = true
+gen_flat2d.workspace = true
+gen_anomaly.workspace = true

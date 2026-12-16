@@ -1,0 +1,13 @@
+[package]
+name = "uf_save"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+uf_core.workspace = true
+gen_core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ron.workspace = true
+lz4_flex.workspace = true

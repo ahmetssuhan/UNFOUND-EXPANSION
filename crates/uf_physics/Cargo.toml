@@ -1,0 +1,10 @@
+[package]
+name = "uf_physics"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+uf_core.workspace = true
+gen_core.workspace = true
+glam.workspace = true

@@ -1,0 +1,9 @@
+(
+    version: 1,
+    departure_line: "Those I love, and those I don't, will never find me.",
+    departure_alternates: [
+        "The ones I love, and the ones I don't — none of them will ever find me.",
+        "Not the people I love. Not the people I don't. No one will ever find me."
+    ],
+    ui: { "atlas_title": "Atlas of Worlds", "photo_mode": "Photo Mode" }
+)

@@ -1,0 +1,12 @@
+[package]
+name = "gen_core"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+uf_core.workspace = true
+glam.workspace = true
+bytemuck.workspace = true
+serde.workspace = true
+ron.workspace = true

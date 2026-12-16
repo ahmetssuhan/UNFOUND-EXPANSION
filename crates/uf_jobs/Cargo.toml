@@ -1,0 +1,8 @@
+[package]
+name = "uf_jobs"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+crossbeam-channel.workspace = true

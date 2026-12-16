@@ -1,0 +1,11 @@
+[package]
+name = "uf_ui"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+glam.workspace = true
+fontdue.workspace = true
+bytemuck.workspace = true
+gen_core.workspace = true

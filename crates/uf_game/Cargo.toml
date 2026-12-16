@@ -1,0 +1,19 @@
+[package]
+name = "uf_game"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+uf_core.workspace = true
+gen_core.workspace = true
+uf_world.workspace = true
+uf_physics.workspace = true
+uf_ui.workspace = true
+uf_save.workspace = true
+uf_audio.workspace = true
+gen_interior.workspace = true
+gen_fauna.workspace = true
+gen_flat2d.workspace = true
+gen_space.workspace = true
+glam.workspace = true
